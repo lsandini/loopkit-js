@@ -1,0 +1,74 @@
+{
+  "name": "@lsandini/loopkit-js",
+  "version": "1.0.0",
+  "description": "JavaScript implementation of the LoopKit v3.4 automated insulin delivery algorithm with IOB/COB calculations, glucose predictions, and dosing recommendations",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "lint": "eslint lib/ test/ examples/ index.js",
+    "lint:fix": "eslint --fix lib/ test/ examples/ index.js",
+    "docs": "jsdoc -c jsdoc.json",
+    "prepublishOnly": "npm test && npm run lint",
+    "example:basic": "node examples/basic-example.js",
+    "example:predict": "node examples/prediction-example.js", 
+    "example:full": "node examples/full-example.js",
+    "example:demo": "node examples/standalone-demo.js"
+  },
+  "keywords": [
+    "diabetes",
+    "insulin",
+    "loop",
+    "loopkit",
+    "artificial-pancreas",
+    "closed-loop",
+    "algorithm",
+    "cgm",
+    "insulin-pump",
+    "healthcare",
+    "medical-device",
+    "iob",
+    "cob",
+    "glucose-prediction",
+    "nightscout",
+    "openaps",
+    "dosing",
+    "temp-basal",
+    "bolus-calculator"
+  ],
+  "author": {
+    "name": "Lorenzo Sandini",
+    "email": "lorenzo@sandini.org"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lsandini/loopkit-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lsandini/loopkit-js/issues"
+  },
+  "homepage": "https://github.com/lsandini/loopkit-js#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "lib/",
+    "examples/",
+    "README.md",
+    "LICENSE"
+  ],
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "eslint": "^8.0.0",
+    "jsdoc": "^4.0.0"
+  },
+  "dependencies": {},
+  "publishConfig": {
+    "access": "public"
+  }
+}
